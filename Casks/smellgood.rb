@@ -1,7 +1,7 @@
 cask "smellgood" do
   # 這兩個值由 scripts/release.sh 填好，產生在 build/release/tap/Casks/smellgood.rb。
-  version "0.0.1"
-  sha256 "efa2be427f1bfd3a93ea8aa504376df656610f21ef1f7beb1001b999cdbf5244"
+  version "0.0.2"
+  sha256 "9782b187859ffda930a8f65eac53aa5ec7c16151941b4d464ae9408017bce58d"
 
   url "https://github.com/evai-forge/homebrew-smellgood/releases/download/v#{version}/SmellGood-#{version}.dmg"
   name "SmellGood"
