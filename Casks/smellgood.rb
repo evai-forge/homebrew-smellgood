@@ -1,11 +1,11 @@
 cask "smellgood" do
   # 這兩個值由 scripts/release.sh 填好，產生在 build/release/tap/Casks/smellgood.rb。
-  version "0.0.2"
-  sha256 "9782b187859ffda930a8f65eac53aa5ec7c16151941b4d464ae9408017bce58d"
+  version "0.0.3"
+  sha256 "446f1023f359cdd5dba2974afdbe66a4ec9d4657affac7bbef2cd11b361934a6"
 
   url "https://github.com/evai-forge/homebrew-smellgood/releases/download/v#{version}/SmellGood-#{version}.dmg"
   name "SmellGood"
-  desc "Viewer for the Go code smell scanner smell: metrics, duplicates, layering, hotspots, lint"
+  desc "Viewer for the Go code smell scanner go-smell: metrics, duplicates, layering, hotspots, lint"
   homepage "https://github.com/evai-forge/homebrew-smellgood"
 
   # Lint 畫面靠 golangci-lint（Homebrew 的 formula 自己依賴 go），所以裝 App 時一併裝好。
@@ -15,8 +15,8 @@ cask "smellgood" do
   depends_on arch: :arm64
 
   app "SmellGood.app"
-  # smell 命令列工具內附在 App 裡，所以會跟著 App 一起更新。
-  binary "#{appdir}/SmellGood.app/Contents/MacOS/smell"
+  # go-smell 命令列工具內附在 App 裡，所以會跟著 App 一起更新。
+  binary "#{appdir}/SmellGood.app/Contents/MacOS/go-smell"
 
   zap trash: [
     "~/Library/Preferences/com.evai.smellgood.plist",
