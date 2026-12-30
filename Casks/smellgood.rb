@@ -1,7 +1,7 @@
 cask "smellgood" do
   # 這兩個值由 scripts/release.sh 填好，產生在 build/release/tap/Casks/smellgood.rb。
-  version "0.0.4"
-  sha256 "8a7e89d9e04eb7cb1c5bb82aaeebfbea577e4ecd62663bb397f93869698094be"
+  version "0.0.6"
+  sha256 "d63f0a6c17d941be602e858e2e6c840f4b4b6cdaac89580111aa091af6473373"
 
   url "https://github.com/evai-forge/homebrew-smellgood/releases/download/v#{version}/SmellGood-#{version}.dmg"
   name "SmellGood"
@@ -19,6 +19,7 @@ cask "smellgood" do
   binary "#{appdir}/SmellGood.app/Contents/MacOS/go-smell"
 
   zap trash: [
+    "~/Library/Caches/SmellGood",
     "~/Library/Preferences/com.evai.smellgood.plist",
     "~/Library/Saved Application State/com.evai.smellgood.savedState",
   ]
