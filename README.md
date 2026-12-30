@@ -1,6 +1,6 @@
 # SmellGood
 
-macOS 的 code smell 檢視器，主要看 Go，重複程式碼也支援 Swift 與 Python：函式指標超標、重複程式碼、分層違規、大型型別、全域狀態、資料叢集、修改熱點、簽名與呼叫鏈、golangci-lint 的 Lint；函式指標、重複與分層合成一個 Smell Score。只有在「重複程式碼」的精靈按「套用到檔案」才會改你的檔案，而且可以復原。內附命令列工具 `go-smell`。
+macOS 的 code smell 檢視器，主要看 Go，重複程式碼也支援 Swift 與 Python：函式指標超標、重複程式碼、分層違規、大型型別、全域狀態、資料叢集、修改熱點、簽名與呼叫鏈、golangci-lint 的 Lint；函式指標、重複與分層合成一個 Smell Score。只有在「重複程式碼」或「分層違規」的精靈按「套用到檔案」，才會改你的檔案，而且可以復原。內附命令列工具 `go-smell`。
 
 ## 安裝
 
